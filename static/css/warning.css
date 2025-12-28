@@ -1,0 +1,3 @@
+body { background: #1a1a1a; color: white; display: flex; align-items: center; min-height: 100vh; font-family: sans-serif; }
+    .warning-card { background: rgba(255,255,255,0.05); border: 1px solid #dc3545; border-radius: 20px; padding: 30px; }
+    .btn-danger { background: #dc3545; border: none; }

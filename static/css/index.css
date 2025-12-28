@@ -1,0 +1,55 @@
+body {
+      background: radial-gradient(circle at top right, #833ab4, #fd1d1d, #fcb045);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 20px;
+      padding: 40px;
+      color: white;
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    }
+    .btn-download {
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      border: none;
+      color: white;
+      padding: 12px;
+      border-radius: 10px;
+      transition: transform 0.2s;
+    }
+    .btn-download:hover {
+      transform: scale(1.02);
+      color: white;
+    }
+    .btn-download:disabled {
+      opacity: 0.8;
+      cursor: not-allowed;
+    }
+    .form-control {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: white;
+      border-radius: 10px;
+    }
+    .form-control:focus {
+      background: rgba(255, 255, 255, 0.2);
+      color: white;
+      border-color: #fcb045;
+      box-shadow: none;
+    }
+    .form-control::placeholder { color: rgba(255,255,255,0.6); }
+    .title { font-weight: 800; letter-spacing: -1px; }
+    
+    /* Loading Animation Styles */
+    .loader-box {
+      display: none; /* By default hidden */
+      margin-top: 20px;
+      padding: 15px;
+      border-radius: 10px;
+      background: rgba(0,0,0,0.2);
+    }
